@@ -1,26 +1,68 @@
 {
   "archer": {
     "name": "Cung Thủ",
-    "desc": "Tầm xa. Chỉ bắn khi ĐỨNG YÊN – di chuyển để né, dừng lại để bắn.",
-    "maxHp": 100,
-    "atk": 12,
-    "atkInterval": 0.55,
-    "moveSpeed": 200,
-    "range": 560,
+    "desc": "Tầm xa, sát thương đều. Chỉ bắn khi ĐỨNG YÊN – di chuyển để né, dừng lại để bắn.",
+    "icon": "🏹",
+    "maxHp": 100, "atk": 12, "atkInterval": 0.55, "moveSpeed": 200, "range": 560, "armor": 0,
     "attackWhileMoving": false,
-    "projectileSpeed": 620,
-    "skill": { "id": "arrowRain", "name": "Mưa Tên", "cooldown": 6, "radius": 90, "damageRatio": 2.2, "delay": 0.35 }
+    "attack": { "type": "projectile", "speed": 620, "radius": 5 },
+    "skill": { "id": "arrowRain", "name": "Mưa Tên", "cooldown": 6, "radius": 90, "damageRatio": 2.2, "delay": 0.35 },
+    "ultimate": { "id": "arrowStorm", "name": "Bão Tiễn", "damageRatio": 1.6, "count": 28 },
+    "passive": { "name": "Mắt Ưng", "desc": "+15% tốc đánh", "atkSpeed": 0.15 }
   },
   "warrior": {
     "name": "Chiến Binh",
-    "desc": "Cận chiến. Tự chém khi quái ở gần, đánh được cả khi đang chạy.",
-    "maxHp": 160,
-    "atk": 16,
-    "atkInterval": 0.7,
-    "moveSpeed": 185,
-    "range": 90,
+    "desc": "Cận chiến, chém vòng cung trúng nhiều quái. Đánh được cả khi đang chạy.",
+    "icon": "⚔️",
+    "maxHp": 160, "atk": 16, "atkInterval": 0.7, "moveSpeed": 185, "range": 90, "armor": 10,
     "attackWhileMoving": true,
-    "arcHalfAngleDeg": 65,
-    "skill": { "id": "whirlwind", "name": "Chém Xoáy", "cooldown": 5, "radius": 125, "damageRatio": 2.0, "delay": 0 }
+    "attack": { "type": "melee", "arcHalfAngleDeg": 65 },
+    "skill": { "id": "whirlwind", "name": "Chém Xoáy", "cooldown": 5, "radius": 125, "damageRatio": 2.0, "delay": 0 },
+    "ultimate": { "id": "quake", "name": "Địa Chấn", "damageRatio": 5, "radius": 230 },
+    "passive": { "name": "Bền Bỉ", "desc": "+15% máu tối đa", "maxHpPct": 0.15 }
+  },
+  "guardian": {
+    "name": "Hộ Vệ",
+    "desc": "Cực trâu. Skill tạo khiên hấp thụ sát thương và đẩy lùi quái xung quanh.",
+    "icon": "🛡️",
+    "maxHp": 220, "atk": 12, "atkInterval": 0.8, "moveSpeed": 175, "range": 80, "armor": 30,
+    "attackWhileMoving": true,
+    "attack": { "type": "melee", "arcHalfAngleDeg": 55 },
+    "skill": { "id": "shieldBash", "name": "Khiên Phản Kích", "cooldown": 7, "radius": 115, "damageRatio": 1.5, "delay": 0, "shieldPct": 0.3 },
+    "ultimate": { "id": "fortress", "name": "Pháo Đài Bất Khuất", "damageRatio": 1.3, "radius": 170, "duration": 3, "pulses": 6 },
+    "passive": { "name": "Giáp Dày", "desc": "Giảm 15% sát thương nhận vào", "damageReduction": 0.15 }
+  },
+  "assassin": {
+    "name": "Sát Thủ",
+    "desc": "Cận chiến đơn mục tiêu, đánh rất nhanh, chí mạng cao. Skill chém bóng 3 quái gần nhất.",
+    "icon": "🗡️",
+    "maxHp": 110, "atk": 13, "atkInterval": 0.38, "moveSpeed": 215, "range": 72, "armor": 0, "crit": 0.15,
+    "attackWhileMoving": true,
+    "attack": { "type": "melee", "arcHalfAngleDeg": 30 },
+    "skill": { "id": "shadowStrike", "name": "Bóng Ảnh", "cooldown": 5, "radius": 260, "damageRatio": 2.6, "delay": 0, "count": 3 },
+    "ultimate": { "id": "deathDance", "name": "Vũ Điệu Tử Thần", "damageRatio": 2.0, "count": 12 },
+    "passive": { "name": "Sát Ý", "desc": "+15% tỉ lệ chí mạng", "crit": 0.15 }
+  },
+  "mage": {
+    "name": "Pháp Sư",
+    "desc": "Tầm xa, cầu phép nổ lan. Máu giấy nhưng dọn đám đông cực tốt. Chỉ niệm phép khi đứng yên.",
+    "icon": "🔮",
+    "maxHp": 90, "atk": 18, "atkInterval": 0.9, "moveSpeed": 190, "range": 480, "armor": 0,
+    "attackWhileMoving": false,
+    "attack": { "type": "orb", "speed": 380, "radius": 9, "explodeRadius": 55 },
+    "skill": { "id": "meteor", "name": "Thiên Thạch", "cooldown": 7, "radius": 120, "damageRatio": 3.2, "delay": 0.6 },
+    "ultimate": { "id": "meteorShower", "name": "Mưa Sao Băng", "damageRatio": 3, "radius": 100, "count": 8 },
+    "passive": { "name": "Uyên Bác", "desc": "+20% vùng ảnh hưởng", "area": 0.2 }
+  },
+  "summoner": {
+    "name": "Triệu Hồi Sư",
+    "desc": "Đánh bằng lính triệu hồi. Lính không phải hero, tự đuổi theo quái. Bắn tia phép khi đứng yên.",
+    "icon": "👻",
+    "maxHp": 105, "atk": 11, "atkInterval": 0.8, "moveSpeed": 195, "range": 400, "armor": 5,
+    "attackWhileMoving": false,
+    "attack": { "type": "projectile", "speed": 460, "radius": 6 },
+    "skill": { "id": "summon", "name": "Triệu Hồi", "cooldown": 6, "radius": 0, "damageRatio": 0.7, "delay": 0, "count": 2, "life": 12 },
+    "ultimate": { "id": "army", "name": "Đại Quân", "damageRatio": 0.8, "count": 6, "life": 10 },
+    "passive": { "name": "Khế Ước", "desc": "Lính +25% sát thương, +1 lính tối đa", "minionDmg": 0.25, "maxMinions": 1 }
   }
 }

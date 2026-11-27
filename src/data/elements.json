@@ -1,18 +1,32 @@
 {
   "fire": {
-    "name": "Hỏa",
-    "color": "#ff6a3d",
+    "name": "Hỏa", "color": "#ff6a3d", "icon": "🔥",
     "desc": "Thiêu đốt: quái mất máu theo thời gian.",
-    "burnDuration": 3,
-    "burnDpsRatio": 0.3
+    "auraDuration": 3, "burnDpsRatio": 0.3, "weakTo": "ice"
   },
   "ice": {
-    "name": "Băng",
-    "color": "#6ad8ff",
+    "name": "Băng", "color": "#6ad8ff", "icon": "❄️",
     "desc": "Làm chậm, đủ 3 tầng thì đóng băng quái.",
-    "chillDuration": 2.5,
-    "slowPerStack": 0.18,
-    "freezeStacks": 3,
-    "freezeDuration": 1.5
+    "auraDuration": 2.5, "slowPerStack": 0.18, "freezeStacks": 3, "freezeDuration": 1.5, "weakTo": "fire"
+  },
+  "lightning": {
+    "name": "Lôi", "color": "#ffe14d", "icon": "⚡",
+    "desc": "Đòn đánh nảy sét sang 1 quái gần đó (50% sát thương).",
+    "auraDuration": 3, "chainRatio": 0.5, "chainRange": 140, "weakTo": "wind"
+  },
+  "wind": {
+    "name": "Phong", "color": "#7dffb0", "icon": "🌪️",
+    "desc": "Đẩy lùi quái mạnh, hero chạy nhanh hơn 10%.",
+    "auraDuration": 3, "knockback": 30, "heroSpeed": 0.1, "weakTo": "lightning"
+  },
+  "light": {
+    "name": "Quang", "color": "#fff3b0", "icon": "✨",
+    "desc": "Quái bị đánh dấu nhận thêm 15% sát thương; mỗi đòn hồi chút máu.",
+    "auraDuration": 4, "vulnerable": 0.15, "healPerHitPct": 0.004, "weakTo": "dark"
+  },
+  "dark": {
+    "name": "Ám", "color": "#b06aff", "icon": "🌑",
+    "desc": "Hút máu 5% sát thương gây ra; quái bị đánh dấu gây ít hơn 20% sát thương.",
+    "auraDuration": 4, "lifesteal": 0.05, "weaken": 0.2, "weakTo": "light"
   }
 }

@@ -1,10 +1,20 @@
-{
-  "name": "Cổng E – Hang Goblin",
-  "rank": "E",
-  "rooms": [
-    { "spawns": { "slime": 6, "goblinArcher": 2 } },
-    { "spawns": { "slime": 5, "goblinArcher": 3, "wolf": 2 } },
-    { "spawns": { "slime": 4, "goblinArcher": 3, "wolf": 3 } },
-    { "spawns": { "goblinChief": 1 }, "boss": true }
-  ]
-}
+[
+  { "id": "E", "rank": "E", "name": "Hang Goblin", "element": null, "minLevel": 1, "rooms": 3, "baseCount": 7,
+    "hpMult": 1, "atkMult": 1, "expMult": 1, "goldMult": 1, "itemTier": 1, "modifiers": 0,
+    "pool": { "slime": 5, "goblinArcher": 3, "wolf": 2 }, "boss": "goblinChief", "floor": "#0d1220", "grid": "#18213a" },
+  { "id": "D", "rank": "D", "name": "Rừng Sấm Sét", "element": "lightning", "minLevel": 10, "rooms": 3, "baseCount": 8,
+    "hpMult": 4, "atkMult": 3, "expMult": 3, "goldMult": 2, "itemTier": 2, "modifiers": 1,
+    "pool": { "sparkBeetle": 4, "stormShaman": 3, "stormLizard": 3 }, "boss": "spiderQueen", "floor": "#14140c", "grid": "#2a2814" },
+  { "id": "C", "rank": "C", "name": "Hầm Băng Vĩnh Cửu", "element": "ice", "minLevel": 25, "rooms": 4, "baseCount": 8,
+    "hpMult": 9, "atkMult": 6, "expMult": 7, "goldMult": 4, "itemTier": 3, "modifiers": 1,
+    "pool": { "frostSkeleton": 4, "boneArcher": 3, "iceWolf": 3 }, "boss": "boneKnight", "floor": "#0c1620", "grid": "#16283a" },
+  { "id": "B", "rank": "B", "name": "Lòng Núi Lửa", "element": "fire", "minLevel": 45, "rooms": 4, "baseCount": 9,
+    "hpMult": 18, "atkMult": 10, "expMult": 14, "goldMult": 7, "itemTier": 4, "modifiers": 2,
+    "pool": { "fireImp": 4, "salamander": 3, "magmaGolem": 2 }, "boss": "fireWerewolf", "floor": "#1a0e0a", "grid": "#33180f" },
+  { "id": "A", "rank": "A", "name": "Đền Thần Bão", "element": "wind", "minLevel": 65, "rooms": 5, "baseCount": 9,
+    "hpMult": 28, "atkMult": 14, "expMult": 25, "goldMult": 11, "itemTier": 5, "modifiers": 2,
+    "pool": { "harpy": 4, "windHound": 3, "galeSpirit": 3 }, "boss": "stormTitan", "floor": "#0c1a14", "grid": "#163024" },
+  { "id": "S", "rank": "S", "name": "Vực Hỗn Mang", "element": "dark", "minLevel": 85, "rooms": 5, "baseCount": 10,
+    "hpMult": 38, "atkMult": 18, "expMult": 40, "goldMult": 16, "itemTier": 6, "modifiers": 3,
+    "pool": { "shadowKnight": 3, "wraith": 4, "voidSpawn": 3 }, "boss": "riftLord", "floor": "#120a1c", "grid": "#24143a" }
+]

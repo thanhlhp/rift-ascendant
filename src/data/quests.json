@@ -1,0 +1,17 @@
+{
+  "daily": [
+    { "id": "kill", "text": "Hạ {n} quái", "min": 60, "max": 120, "goldPer": 2 },
+    { "id": "clear", "text": "Chinh phục {n} cổng", "min": 1, "max": 3, "goldPer": 150 },
+    { "id": "boss", "text": "Hạ {n} boss", "min": 1, "max": 2, "goldPer": 200 },
+    { "id": "reaction", "text": "Kích hoạt {n} phản ứng nguyên tố", "min": 15, "max": 40, "goldPer": 8, "needsDual": true },
+    { "id": "ultimate", "text": "Dùng tối thượng {n} lần", "min": 3, "max": 6, "goldPer": 40, "needsUltimate": true }
+  ],
+  "dailyReward": { "statPoints": 3, "gold": 300 },
+  "hidden": [
+    { "id": "untouchable", "text": "Hạ boss mà không trúng đòn nào trong phòng boss", "title": "Bất Khả Xâm Phạm", "bonusText": "+8% sát thương", "bonus": { "dmg": 0.08 } },
+    { "id": "elementalist", "text": "Kích hoạt tổng cộng 200 phản ứng nguyên tố", "title": "Bậc Thầy Nguyên Tố", "bonusText": "+15% sát thương phản ứng", "bonus": { "reactionDmg": 0.15 } },
+    { "id": "slayer", "text": "Hạ tổng cộng 1000 quái", "title": "Đồ Tể Hầm Ngục", "bonusText": "+5% ATK, +5% tốc đánh", "bonus": { "atkPct": 0.05, "atkSpeed": 0.05 } },
+    { "id": "speedrun", "text": "Chinh phục 1 cổng trong dưới 60 giây", "title": "Gió Thoảng", "bonusText": "+8% tốc chạy", "bonus": { "speed": 0.08 } },
+    { "id": "sRank", "text": "Chinh phục Cổng S", "title": "Thợ Săn Hạng S", "bonusText": "+10% mọi chỉ số chiến đấu", "bonus": { "dmg": 0.1, "hpPct": 0.1 } }
+  ]
+}

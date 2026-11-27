@@ -1,19 +1,58 @@
 {
-  "slime": {
-    "name": "Slime", "behavior": "chase", "maxHp": 32, "atk": 8, "speed": 72, "radius": 15, "exp": 2, "color": "#7bd46a"
-  },
-  "goblinArcher": {
-    "name": "Goblin Cung", "behavior": "ranged", "maxHp": 24, "atk": 7, "speed": 65, "radius": 14, "exp": 3, "color": "#c9a24a",
-    "fireInterval": 2.2, "projectileSpeed": 230, "keepDistance": 240
-  },
-  "wolf": {
-    "name": "Sói Hang", "behavior": "charger", "maxHp": 44, "atk": 14, "speed": 95, "radius": 18, "exp": 4, "color": "#9a8fb0",
-    "chargeRange": 280, "chargeWindup": 0.8, "chargeSpeed": 540, "chargeDuration": 0.45, "chargeCooldown": 2.6
-  },
-  "goblinChief": {
-    "name": "Goblin Trưởng", "behavior": "boss", "maxHp": 1100, "atk": 22, "speed": 82, "radius": 38, "exp": 30, "color": "#d0603a",
+  "slime": { "name": "Slime", "behavior": "chase", "maxHp": 32, "atk": 8, "speed": 72, "radius": 15, "exp": 2, "color": "#7bd46a" },
+  "goblinArcher": { "name": "Goblin Cung", "behavior": "ranged", "maxHp": 24, "atk": 7, "speed": 65, "radius": 14, "exp": 3, "color": "#c9a24a",
+    "fireInterval": 2.2, "projectileSpeed": 230, "keepDistance": 240, "shots": 1 },
+  "wolf": { "name": "Sói Hang", "behavior": "charger", "maxHp": 44, "atk": 14, "speed": 95, "radius": 18, "exp": 4, "color": "#9a8fb0",
+    "chargeRange": 280, "chargeWindup": 0.8, "chargeSpeed": 540, "chargeDuration": 0.45, "chargeCooldown": 2.6 },
+
+  "stormLizard": { "name": "Thằn Lằn Sấm", "behavior": "charger", "maxHp": 50, "atk": 15, "speed": 100, "radius": 17, "exp": 4, "color": "#d8c84a",
+    "chargeRange": 300, "chargeWindup": 0.7, "chargeSpeed": 600, "chargeDuration": 0.4, "chargeCooldown": 2.4 },
+  "stormShaman": { "name": "Goblin Sấm", "behavior": "ranged", "maxHp": 30, "atk": 9, "speed": 60, "radius": 15, "exp": 4, "color": "#e8e070",
+    "fireInterval": 2.6, "projectileSpeed": 260, "keepDistance": 260, "shots": 3, "spreadDeg": 18 },
+  "sparkBeetle": { "name": "Bọ Tia Lửa", "behavior": "chase", "maxHp": 26, "atk": 9, "speed": 110, "radius": 12, "exp": 2, "color": "#c0b030" },
+
+  "frostSkeleton": { "name": "Xương Băng", "behavior": "chase", "maxHp": 70, "atk": 12, "speed": 62, "radius": 17, "exp": 4, "color": "#a8d8f0" },
+  "boneArcher": { "name": "Cung Thủ Xương", "behavior": "ranged", "maxHp": 34, "atk": 10, "speed": 58, "radius": 14, "exp": 4, "color": "#d0e0f0",
+    "fireInterval": 2.0, "projectileSpeed": 280, "keepDistance": 280, "shots": 1 },
+  "iceWolf": { "name": "Sói Băng", "behavior": "charger", "maxHp": 60, "atk": 16, "speed": 100, "radius": 19, "exp": 5, "color": "#7ab8e0",
+    "chargeRange": 300, "chargeWindup": 0.75, "chargeSpeed": 560, "chargeDuration": 0.45, "chargeCooldown": 2.4 },
+
+  "fireImp": { "name": "Quỷ Lửa", "behavior": "exploder", "maxHp": 28, "atk": 22, "speed": 135, "radius": 13, "exp": 3, "color": "#ff7a3a",
+    "explodeRange": 55, "explodeWindup": 0.6, "explodeRadius": 85 },
+  "salamander": { "name": "Kỳ Nhông Lửa", "behavior": "ranged", "maxHp": 45, "atk": 12, "speed": 70, "radius": 16, "exp": 5, "color": "#e04a2a",
+    "fireInterval": 2.4, "projectileSpeed": 240, "keepDistance": 230, "shots": 5, "spreadDeg": 14 },
+  "magmaGolem": { "name": "Golem Dung Nham", "behavior": "chase", "maxHp": 140, "atk": 20, "speed": 50, "radius": 24, "exp": 8, "color": "#a0402a" },
+
+  "harpy": { "name": "Nữ Yêu Gió", "behavior": "ranged", "maxHp": 40, "atk": 11, "speed": 120, "radius": 15, "exp": 5, "color": "#9af0c0",
+    "fireInterval": 1.6, "projectileSpeed": 320, "keepDistance": 200, "shots": 2, "spreadDeg": 10 },
+  "windHound": { "name": "Chó Bão", "behavior": "charger", "maxHp": 55, "atk": 15, "speed": 120, "radius": 17, "exp": 5, "color": "#60d090",
+    "chargeRange": 320, "chargeWindup": 0.6, "chargeSpeed": 650, "chargeDuration": 0.4, "chargeCooldown": 2.0 },
+  "galeSpirit": { "name": "Linh Gió", "behavior": "exploder", "maxHp": 35, "atk": 20, "speed": 150, "radius": 13, "exp": 4, "color": "#b0ffd8",
+    "explodeRange": 55, "explodeWindup": 0.5, "explodeRadius": 80 },
+
+  "shadowKnight": { "name": "Hiệp Sĩ Bóng", "behavior": "charger", "maxHp": 110, "atk": 22, "speed": 85, "radius": 21, "exp": 8, "color": "#6a4a9a",
+    "chargeRange": 300, "chargeWindup": 0.7, "chargeSpeed": 600, "chargeDuration": 0.5, "chargeCooldown": 2.2 },
+  "wraith": { "name": "Oán Linh", "behavior": "ranged", "maxHp": 50, "atk": 13, "speed": 90, "radius": 15, "exp": 6, "color": "#8a6ad0",
+    "fireInterval": 2.0, "projectileSpeed": 270, "keepDistance": 250, "shots": 4, "spreadDeg": 16 },
+  "voidSpawn": { "name": "Hư Linh", "behavior": "exploder", "maxHp": 45, "atk": 26, "speed": 140, "radius": 14, "exp": 5, "color": "#4a2a7a",
+    "explodeRange": 60, "explodeWindup": 0.55, "explodeRadius": 90 },
+
+  "goblinChief": { "name": "Goblin Trưởng", "behavior": "boss", "maxHp": 1100, "atk": 22, "speed": 82, "radius": 38, "exp": 30, "color": "#d0603a",
     "slamInterval": 3.6, "slamRadius": 115, "slamWindup": 1.0, "slamDamage": 26,
-    "ringInterval": 4.5, "ringBullets": 14, "ringSpeed": 190, "ringDamage": 10,
-    "summonInterval": 7, "summonCount": 2
-  }
+    "ringInterval": 4.5, "ringBullets": 14, "ringSpeed": 190, "ringDamage": 10, "summonInterval": 7, "summonCount": 2, "summonKey": "slime" },
+  "spiderQueen": { "name": "Nhện Mẹ Sấm", "behavior": "boss", "maxHp": 1300, "atk": 22, "speed": 95, "radius": 36, "exp": 40, "color": "#e0d040",
+    "slamInterval": 3.2, "slamRadius": 110, "slamWindup": 0.9, "slamDamage": 26,
+    "ringInterval": 3.8, "ringBullets": 16, "ringSpeed": 210, "ringDamage": 11, "summonInterval": 6, "summonCount": 3, "summonKey": "sparkBeetle" },
+  "boneKnight": { "name": "Kỵ Sĩ Xương", "behavior": "boss", "maxHp": 1600, "atk": 24, "speed": 85, "radius": 38, "exp": 50, "color": "#bfe4ff",
+    "slamInterval": 3.4, "slamRadius": 125, "slamWindup": 1.0, "slamDamage": 28, "dashInterval": 5, "dashSpeed": 620,
+    "ringInterval": 4.2, "ringBullets": 18, "ringSpeed": 200, "ringDamage": 11, "summonInterval": 7, "summonCount": 2, "summonKey": "frostSkeleton" },
+  "fireWerewolf": { "name": "Người Sói Lửa", "behavior": "boss", "maxHp": 1900, "atk": 26, "speed": 105, "radius": 36, "exp": 60, "color": "#ff5a2a",
+    "slamInterval": 3.0, "slamRadius": 120, "slamWindup": 0.9, "slamDamage": 30, "dashInterval": 4, "dashSpeed": 700,
+    "ringInterval": 3.6, "ringBullets": 20, "ringSpeed": 220, "ringDamage": 12, "summonInterval": 6.5, "summonCount": 3, "summonKey": "fireImp" },
+  "stormTitan": { "name": "Thần Khổng Lồ Bão", "behavior": "boss", "maxHp": 2300, "atk": 28, "speed": 80, "radius": 44, "exp": 80, "color": "#70f0b0",
+    "slamInterval": 2.8, "slamRadius": 140, "slamWindup": 1.0, "slamDamage": 32, "dashInterval": 5, "dashSpeed": 650,
+    "ringInterval": 3.2, "ringBullets": 22, "ringSpeed": 230, "ringDamage": 12, "summonInterval": 6, "summonCount": 3, "summonKey": "galeSpirit" },
+  "riftLord": { "name": "Chúa Tể Vết Nứt", "behavior": "boss", "maxHp": 2800, "atk": 30, "speed": 95, "radius": 46, "exp": 120, "color": "#b06aff",
+    "slamInterval": 2.6, "slamRadius": 145, "slamWindup": 0.9, "slamDamage": 34, "dashInterval": 4, "dashSpeed": 720,
+    "ringInterval": 2.8, "ringBullets": 24, "ringSpeed": 240, "ringDamage": 13, "summonInterval": 5.5, "summonCount": 3, "summonKey": "voidSpawn" }
 }

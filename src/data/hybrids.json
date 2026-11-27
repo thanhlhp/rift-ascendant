@@ -1,0 +1,8 @@
+{
+  "warrior+mage": { "name": "Ma Kiếm Sĩ", "desc": "Mỗi nhát chém phóng ra sóng phép nguyên tố bay xa." },
+  "assassin+summoner": { "name": "Bóng Chủ", "desc": "Quái bị kết liễu biến thành bóng chiến đấu cho bạn trong 10 giây." },
+  "archer+assassin": { "name": "Thợ Săn Đêm", "desc": "Tên chí mạng nảy sang thêm 1 quái và tăng 20% tốc chạy trong 1 giây." },
+  "guardian+warrior": { "name": "Thành Trì", "desc": "Khiên vỡ gây nổ lớn quanh hero (3x ATK)." },
+  "mage+summoner": { "name": "Pháp Vương", "desc": "Lính triệu hồi là tinh linh nguyên tố, bắn cầu phép từ xa." },
+  "archer+guardian": { "name": "Pháo Đài", "desc": "Đứng yên mỗi giây +6% sát thương và +3% giảm sát thương (tối đa 10 tầng)." }
+}

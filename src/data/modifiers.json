@@ -1,0 +1,7 @@
+[
+  { "id": "fast", "name": "Cuồng Nộ", "desc": "Quái nhanh hơn 30%" },
+  { "id": "tough", "name": "Da Thép", "desc": "Quái nhiều hơn 35% máu" },
+  { "id": "explode", "name": "Tử Bạo", "desc": "Quái nổ nhỏ khi chết" },
+  { "id": "bullets", "name": "Mưa Đạn", "desc": "Đạn quái bay nhanh hơn 40%" },
+  { "id": "horde", "name": "Bầy Đàn", "desc": "Thêm 30% số quái mỗi phòng" }
+]
