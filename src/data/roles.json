@@ -1,0 +1,26 @@
+{
+  "archer": {
+    "name": "Cung Thủ",
+    "desc": "Tầm xa. Chỉ bắn khi ĐỨNG YÊN – di chuyển để né, dừng lại để bắn.",
+    "maxHp": 100,
+    "atk": 12,
+    "atkInterval": 0.55,
+    "moveSpeed": 200,
+    "range": 560,
+    "attackWhileMoving": false,
+    "projectileSpeed": 620,
+    "skill": { "id": "arrowRain", "name": "Mưa Tên", "cooldown": 6, "radius": 90, "damageRatio": 2.2, "delay": 0.35 }
+  },
+  "warrior": {
+    "name": "Chiến Binh",
+    "desc": "Cận chiến. Tự chém khi quái ở gần, đánh được cả khi đang chạy.",
+    "maxHp": 160,
+    "atk": 16,
+    "atkInterval": 0.7,
+    "moveSpeed": 185,
+    "range": 90,
+    "attackWhileMoving": true,
+    "arcHalfAngleDeg": 65,
+    "skill": { "id": "whirlwind", "name": "Chém Xoáy", "cooldown": 5, "radius": 125, "damageRatio": 2.0, "delay": 0 }
+  }
+}

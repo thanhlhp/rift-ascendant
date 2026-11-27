@@ -1,0 +1,19 @@
+{
+  "slime": {
+    "name": "Slime", "behavior": "chase", "maxHp": 32, "atk": 8, "speed": 72, "radius": 15, "exp": 2, "color": "#7bd46a"
+  },
+  "goblinArcher": {
+    "name": "Goblin Cung", "behavior": "ranged", "maxHp": 24, "atk": 7, "speed": 65, "radius": 14, "exp": 3, "color": "#c9a24a",
+    "fireInterval": 2.2, "projectileSpeed": 230, "keepDistance": 240
+  },
+  "wolf": {
+    "name": "Sói Hang", "behavior": "charger", "maxHp": 44, "atk": 14, "speed": 95, "radius": 18, "exp": 4, "color": "#9a8fb0",
+    "chargeRange": 280, "chargeWindup": 0.8, "chargeSpeed": 540, "chargeDuration": 0.45, "chargeCooldown": 2.6
+  },
+  "goblinChief": {
+    "name": "Goblin Trưởng", "behavior": "boss", "maxHp": 1100, "atk": 22, "speed": 82, "radius": 38, "exp": 30, "color": "#d0603a",
+    "slamInterval": 3.6, "slamRadius": 115, "slamWindup": 1.0, "slamDamage": 26,
+    "ringInterval": 4.5, "ringBullets": 14, "ringSpeed": 190, "ringDamage": 10,
+    "summonInterval": 7, "summonCount": 2
+  }
+}

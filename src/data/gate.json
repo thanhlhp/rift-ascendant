@@ -1,0 +1,10 @@
+{
+  "name": "Cổng E – Hang Goblin",
+  "rank": "E",
+  "rooms": [
+    { "spawns": { "slime": 6, "goblinArcher": 2 } },
+    { "spawns": { "slime": 5, "goblinArcher": 3, "wolf": 2 } },
+    { "spawns": { "slime": 4, "goblinArcher": 3, "wolf": 3 } },
+    { "spawns": { "goblinChief": 1 }, "boss": true }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "fire": {
+    "name": "Hỏa",
+    "color": "#ff6a3d",
+    "desc": "Thiêu đốt: quái mất máu theo thời gian.",
+    "burnDuration": 3,
+    "burnDpsRatio": 0.3
+  },
+  "ice": {
+    "name": "Băng",
+    "color": "#6ad8ff",
+    "desc": "Làm chậm, đủ 3 tầng thì đóng băng quái.",
+    "chillDuration": 2.5,
+    "slowPerStack": 0.18,
+    "freezeStacks": 3,
+    "freezeDuration": 1.5
+  }
+}
